@@ -14,7 +14,7 @@ def main():
         choix = input("Votre choix : ")
 
         if choix == "1":
-            produit.produit()
+            produit.chercher_titre()
 
         elif choix == "2":
 
