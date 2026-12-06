@@ -1,11 +1,7 @@
 import produit
 import donnees
-
-
 def main():
-
     while True:
-
         print("\n===== MOVIEHUB =====")
         print("1. Ajouter un film")
         print("2. Afficher la bibliotheque")
@@ -15,7 +11,6 @@ def main():
 
         if choix == "1":
             produit.produit()
-
         elif choix == "2":
 
             elements = donnees.charger_films()
@@ -37,7 +32,6 @@ def main():
 
         else:
             print("Choix invalide.")
-
 
 if __name__ == "__main__":
     main()

@@ -10,10 +10,11 @@ def charger_films():
             return json.load(f)
 
     except FileNotFoundError:
-        return None
+        return []
 
     except json.JSONDecodeError:
-        return None
+        return []
+
 
 
 def sauvegarder_films(films):
