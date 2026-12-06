@@ -1,5 +1,5 @@
 import requests
-API_TOKEN = "your_api_token_here"  
+API_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZmMzYzE3MWE2NGE1MjI5Y2JmZWRlZWRhNzgwNjI0MCIsIm5iZiI6MTc5NjU2NTY4Mi40MjgsInN1YiI6IjZiMTU2YWIyY2Q2NTNkYjhmNDA4NTk4ZSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.4_wKfRiFnj8EBapUECS_OWY9cIPWdT2ALhcuyymdCqk"  
 BASE_URL = "https://api.themoviedb.org/3"
 def chercher_titre(nom, type_media):
     if type_media !="movie":
