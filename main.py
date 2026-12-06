@@ -10,7 +10,12 @@ def main():
         choix = input("Votre choix : ")
 
         if choix == "1":
+<<<<<<< HEAD
             produit.produit()
+=======
+            produit.chercher_titre()
+
+>>>>>>> 2d5b34180969852ddd5594137df0b45ad174c161
         elif choix == "2":
 
             elements = donnees.charger_films()
